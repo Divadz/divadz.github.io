@@ -219,8 +219,8 @@
     }
     .member .member-info {
       position: absolute; bottom: 0; left: 0; right: 0;
-      padding: 40px 16px 16px;
-      background: linear-gradient(to top, rgba(0,0,0,.9) 0%, transparent 100%);
+      padding: 80px 16px 16px;
+      background: linear-gradient(to top, rgba(0,0,0,.95) 0%, rgba(0,0,0,.6) 60%, transparent 100%);
     }
     .member .member-name {
       font-family: 'Oswald', sans-serif;
@@ -236,6 +236,14 @@
       transition: width .4s;
     }
     .member:hover .member-bar { width: 100%; }
+    .member .member-desc {
+      font-size: 12px; color: #ccc; line-height: 1.5;
+      margin-top: 10px;
+      max-height: 0; overflow: hidden;
+      opacity: 0;
+      transition: max-height .5s ease, opacity .4s ease;
+    }
+    .member:hover .member-desc { max-height: 120px; opacity: 1; }
 
     /* ─── GALLERY / LIVE ─── */
     #live { background: var(--dark2); }
@@ -468,9 +476,10 @@
         <p class="section-label">À propos</p>
         <h2 class="section-title">Rock Pop<br /><em>Punchy!</em></h2>
         <div class="divider"></div>
-        <p>Depuis les années 2000, <strong>KENATA</strong> fait vibrer la scène avec son énergie débordante et un talent indéniable. Cinq musiciens à la complicité palpable, une énergie communicative.</p>
-        <p>Au fil des concerts, KENATA s'est imposé comme <span class="highlight">l'une des figures majeures de la scène live lorientaise</span>, devenant ainsi une véritable référence des grands événements de la région.</p>
-        <p>Leurs prestations suscitent toujours un engouement «&nbsp;magique&nbsp;» auprès du public. KENATA propose un répertoire percutant et varié qui mise sur l'énergie du rock et de la pop, et vous invite le temps d'un medley à venir vous éclater dans leur «&nbsp;boite de nuit&nbsp;» façon KENATA !!</p>
+        <p>Depuis les années 2000, <strong>KENATA</strong> fait vibrer la scène avec son énergie débordante et un talent indéniable. Cinq musiciens à la complicité palpable, une alchimie construite concert après concert, qui fait de chaque soirée un moment à part.</p>
+        <p>Au fil des années, le groupe s'est imposé comme <span class="highlight">l'une des figures majeures de la scène live lorientaise</span> — régulier du Festival Interceltique, des grandes salles de la région, et des soirées privées qui finissent toujours trop tôt.</p>
+        <p>KENATA propose un répertoire percutant qui puise dans les classiques du rock et les tubes de la pop pour construire un set à deux vitesses : des morceaux qui font chanter, et une «&nbsp;boite de nuit&nbsp;» façon KENATA qui fait danser jusqu'à l'extinction des feux.</p>
+        <p>Avec plusieurs centaines de concerts à leur actif, le groupe continue de faire grossir une fan base fidèle et enthousiaste, convaincue qu'<strong>aucune soirée KENATA ne ressemble à la précédente</strong>.</p>
         <div class="bio-stats">
           <div class="stat">
             <span class="num">2000</span>
@@ -507,6 +516,7 @@
           <div class="member-role">Chant / Guitare</div>
           <div class="member-name">Florian</div>
           <div class="member-bar"></div>
+          <div class="member-desc">Frontman charismatique, Florian électrise les foules dès la première note. Sa voix puissante et sa présence scénique sont la signature de KENATA.</div>
         </div>
       </div>
       <div class="member">
@@ -515,6 +525,7 @@
           <div class="member-role">Claviers</div>
           <div class="member-name">David</div>
           <div class="member-bar"></div>
+          <div class="member-desc">Architecte des ambiances, David habille chaque morceau de nappes et de mélodies qui font la richesse et la profondeur du son KENATA.</div>
         </div>
       </div>
       <div class="member">
@@ -523,6 +534,7 @@
           <div class="member-role">Guitare Lead</div>
           <div class="member-name">Anthony</div>
           <div class="member-bar"></div>
+          <div class="member-desc">Riffs acérés et solos précis — Anthony impose une guitare lead affûtée qui forme la colonne vertébrale des arrangements du groupe.</div>
         </div>
       </div>
       <div class="member">
@@ -531,6 +543,7 @@
           <div class="member-role">Basse</div>
           <div class="member-name">Sergi</div>
           <div class="member-bar"></div>
+          <div class="member-desc">Groove implacable et fondations béton — Sergi ancre le son KENATA dans une pulsation irrésistible, concert après concert.</div>
         </div>
       </div>
       <div class="member">
@@ -539,6 +552,7 @@
           <div class="member-role">Batterie</div>
           <div class="member-name">Hubert</div>
           <div class="member-bar"></div>
+          <div class="member-desc">Moteur du groupe, Hubert propulse le set avec une frappe puissante et une précision chirurgicale. Impossible de rester immobile.</div>
         </div>
       </div>
     </div>
@@ -577,7 +591,7 @@
     <p class="section-label">Ce qu'on joue</p>
     <h2 class="section-title">Le <em>Répertoire</em></h2>
     <div class="divider"></div>
-    <p class="rep-intro">Un set taillé pour faire vibrer les salles. Covers soigneusement choisies, arrangements live percutants, et une «&nbsp;boite de nuit&nbsp;» façon KENATA au cœur du set.</p>
+    <p class="rep-intro">KENATA ne fait pas que reproduire des tubes — le groupe les réinvente. Chaque soirée suit une architecture pensée pour tenir le public en haleine : une montée en puissance progressive, des moments d'anthologie, et au cœur du set, une séquence «&nbsp;boite de nuit&nbsp;» façon KENATA qui transforme la salle en dancefloor. Des classiques intemporels aux hits d'aujourd'hui, le répertoire couvre 5 décennies de rock et de pop pour ne laisser personne sur le côté.</p>
     <div class="artists-cloud">
       <span class="artist-tag">Queen</span>
       <span class="artist-tag">Supertramp</span>
@@ -604,17 +618,17 @@
       <div class="show-card">
         <div class="card-icon">🎸</div>
         <div class="card-title">Show complet</div>
-        <div class="card-desc">2h30 de concert non-stop, autonome en sonorisation & lumières</div>
+        <div class="card-desc">2h30 de concert non-stop, autonome en sonorisation & lumières. Un set construit pour durer et maintenir l'énergie du début à la fin.</div>
       </div>
       <div class="show-card">
         <div class="card-icon">🎛️</div>
         <div class="card-title">Clés en main</div>
-        <div class="card-desc">Prestation adaptée, matériel professionnel, installation autonome</div>
+        <div class="card-desc">Matériel professionnel, installation et gestion autonomes — KENATA arrive, installe, joue. Aucune contrainte organisationnelle pour vous.</div>
       </div>
       <div class="show-card">
         <div class="card-icon">🎤</div>
         <div class="card-title">Tous formats</div>
-        <div class="card-desc">Bar / café-concert / soirée privée / événementiel / scènes extérieures & festivals</div>
+        <div class="card-desc">Bar, café-concert, soirée privée, mariage, événementiel d'entreprise, scènes extérieures, festivals — la prestation s'adapte à votre cadre.</div>
       </div>
     </div>
   </div>
@@ -687,7 +701,8 @@
         <p class="section-label">Booking & Renseignements</p>
         <h2 class="section-title">On se<br /><em>contacte?</em></h2>
         <div class="divider"></div>
-        <p class="contact-text">Plusieurs centaines de concerts à leur actif, 2h30 de set, autonome en sonorisation & lumières — KENATA vous propose une prestation clés en main adaptée à votre événement.</p>
+        <p class="contact-text">Vous organisez un événement et vous voulez que la soirée soit mémorable ? KENATA propose une prestation clés en main, adaptée à votre contexte et à votre public — de la petite salle intimiste au grand festival en plein air.</p>
+        <p class="contact-text">Le groupe gère l'intégralité de sa logistique technique : sono, lumières, installation et démontage. Vous n'avez qu'à accueillir votre public. Pour toute demande de disponibilité, devis ou renseignements, contactez-nous directement :</p>
         <div class="contact-links">
           <a class="contact-link" href="mailto:contact@kenata.fr">
             <div class="link-icon">✉️</div>
